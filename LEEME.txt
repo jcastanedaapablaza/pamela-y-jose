@@ -1,18 +1,29 @@
-INVITACIÓN PAMELA & JOSÉ — EDICIÓN FINAL PREMIUM V9
-===================================================
+INVITACIÓN PAMELA & JOSÉ — FINAL DELUXE V10
+==========================================
 
-Diseñada con prioridad para teléfonos celulares.
+Esta versión fue reconstruida para funcionar de manera consistente en:
+- iPhone / Safari
+- Android / Chrome
+- Mac y computador
 
-MEJORAS DE ESTA EDICIÓN
-- Portada narrativa con orden correcto.
+MEJORAS PRINCIPALES
+- Sección de regalos integrada directamente en index.html.
+- No depende de JavaScript para mostrar las 13 experiencias.
+- Galería Polaroid sin recortes.
 - Menos espacios vacíos en celular.
-- Fondos más continuos entre secciones.
-- Galería Polaroid con fotografías completas, sin recortes.
-- Fotografías ampliables al tocarlas.
-- Tarjetas de experiencias adaptadas para mostrar mejor las imágenes.
-- Mensaje emotivo antes de confirmar asistencia.
+- Fondos continuos y diseño Mobile First.
 - Formulario publicado y funcional.
-- Archivo .nojekyll incluido para GitHub Pages.
+- Optimizada para GitHub Pages.
 
-Formulario:
+ENLACE DEL FORMULARIO
 https://forms.gle/4fGeeeYmb8B5Dqit5
+
+PARA ACTUALIZAR GITHUB
+1. Entra al repositorio actual.
+2. Agregar archivo > Subir archivos.
+3. Selecciona todo el contenido de esta carpeta.
+4. Confirma con el mensaje:
+   Versión Final Deluxe v10
+5. Espera de 1 a 5 minutos.
+6. Revisa en pestaña privada:
+   https://jcastanedaapablaza.github.io/pamela-y-jose/

@@ -352,6 +352,22 @@ section[id]{scroll-margin-top:72px}
   .hero-card{padding-left:17px!important;padding-right:17px!important}
 }
 
+
+/* V9.1 — corrección robusta de regalos en móviles */
+#galeria{padding-bottom:34px!important}
+#regalos{padding-top:40px!important;padding-bottom:42px!important;min-height:0!important}
+#confirmar{padding-top:42px!important}
+.wish-grid{min-height:0!important}
+.wish-card{opacity:1!important;visibility:visible!important;transform:none}
+@media(max-width:699px){
+  #galeria{padding-bottom:24px!important}
+  #regalos{padding-top:30px!important;padding-bottom:32px!important}
+  #confirmar{padding-top:34px!important}
+  .wish-grid{margin-top:20px!important;margin-bottom:0!important}
+  .wish-card{margin:0!important}
+  .wish-image img{display:block!important;width:100%!important;height:auto!important;object-fit:cover!important}
+}
+
 </style>
 <link rel="preload" as="image" href="assets/foto_08.webp" fetchpriority="high">
 </head>
@@ -385,7 +401,151 @@ section[id]{scroll-margin-top:72px}
 <div class="timeline-item reveal-item"><div class="event-time">22:30 hrs.</div><div class="timeline-icon"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 66V42M40 42l-12-12M40 42l12-13M40 42H20M40 42h20"/><path d="M26 28l-6-8M54 27l7-8M20 42l-10 1M60 42l10 1"/><path d="M19 18l3 5 6 1-5 4 1 6-5-3-6 3 1-6-5-4 6-1zM62 14l3 5 6 1-5 4 1 6-5-3-6 3 1-6-5-4 6-1z"/><circle cx="40" cy="21" r="3"/><path d="M40 12v-7M31 15l-5-6M49 15l5-6"/></svg></div><div class="event-card"><h3>Fiesta</h3><p>La pista se abre para bailar y disfrutar juntos.</p></div></div>
 <div class="timeline-item reveal-item"><div class="event-card"><h3>Término</h3><p>El cierre de una noche que quedará en nuestra historia.</p></div><div class="timeline-icon"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M52 17a24 24 0 1 0 10 42A26 26 0 0 1 52 17z"/><path d="M21 19l2 4 4 2-4 2-2 4-2-4-4-2 4-2zM59 11l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg></div><div class="event-time">03:00 hrs.</div></div>
 </div></div></section><section class="reveal" id="galeria"><div class="wrap"><div class="kicker">Postales de nuestro camino</div><h2 class="title">Nuestra galería</h2><p style="max-width:760px">Viajes, aventuras, paisajes y momentos sencillos que fueron construyendo nuestra historia. Cada fotografía guarda una parte del camino que hoy nos trae hasta aquí.</p><div class="polaroid-grid"><figure class="polaroid reveal-item"><img src="assets/foto_01.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_02.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_03.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_04.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_05.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_06.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_07.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_10.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_11.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_13.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_14.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_15.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_16.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_17.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_18.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_19.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure></div></div></section>
-<section class="gifts reveal" id="regalos"><div class="wrap"><div class="kicker">Experiencias para nuestro próximo viaje</div><h2 class="title">Lista de deseos para la luna de miel</h2><div class="gift-intro story-text" style="text-align:left"><p>Hemos preparado una selección de experiencias que soñamos vivir durante nuestra luna de miel. Puedes elegir una de ellas y regalar su valor sugerido mediante transferencia. Cada aporte se transformará en una nueva postal de nuestra historia como matrimonio.</p></div><div class="wish-grid" id="wishGrid"></div></div></section>
+<section class="gifts reveal" id="regalos"><div class="wrap"><div class="kicker">Experiencias para nuestro próximo viaje</div><h2 class="title">Lista de deseos para la luna de miel</h2><div class="gift-intro story-text" style="text-align:left"><p>Hemos preparado una selección de experiencias que soñamos vivir durante nuestra luna de miel. Puedes elegir una de ellas y regalar su valor sugerido mediante transferencia. Cada aporte se transformará en una nueva postal de nuestra historia como matrimonio.</p></div><div class="wish-grid" id="wishGrid">
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_17.webp" alt="Pasaje a Isla de Pascua" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Pasaje a Isla de Pascua</h3>
+            <div class="wish-price">$500.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(0)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_01.webp" alt="Pasajes ida y vuelta a Puerto Natales" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Pasajes ida y vuelta a Puerto Natales</h3>
+            <div class="wish-price">$300.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(1)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_04.webp" alt="Snorkel en arrecifes de coral" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Snorkel en arrecifes de coral</h3>
+            <div class="wish-price">$200.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(2)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_19.webp" alt="Pasajes ida y vuelta a Puerto Montt" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Pasajes ida y vuelta a Puerto Montt</h3>
+            <div class="wish-price">$150.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(3)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_02.webp" alt="Tour de vinos con almuerzo incluido" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Tour de vinos con almuerzo incluido</h3>
+            <div class="wish-price">$150.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(4)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_08.webp" alt="Pasaje a San Pedro de Atacama" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Pasaje a San Pedro de Atacama</h3>
+            <div class="wish-price">$150.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(5)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_16.webp" alt="Rafting en Futaleufú" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Rafting en Futaleufú</h3>
+            <div class="wish-price">$130.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(6)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_07.webp" alt="Parapente para dos en Las Vizcachas" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Parapente para dos en Las Vizcachas</h3>
+            <div class="wish-price">$130.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(7)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_06.webp" alt="Sesión de fotos y almuerzo frente al mar" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Sesión de fotos y almuerzo frente al mar</h3>
+            <div class="wish-price">$120.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(8)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_15.webp" alt="Una noche en Cascadas de las Ánimas" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Una noche en Cascadas de las Ánimas</h3>
+            <div class="wish-price">$110.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(9)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_18.webp" alt="Día de playa con almuerzo incluido" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Día de playa con almuerzo incluido</h3>
+            <div class="wish-price">$100.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(10)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card">
+          <div class="wish-image">
+            <img src="assets/foto_03.webp" alt="Un día en las Termas Geométricas" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">◇</span>
+          </div>
+          <div class="wish-body">
+            <h3>Un día en las Termas Geométricas</h3>
+            <div class="wish-price">$96.000</div>
+            <button class="btn" type="button" onclick="openGiftModal(11)">Regalar esta experiencia</button>
+          </div>
+        </article>
+<article class="wish-card free-card">
+          <div class="wish-image">
+            <img src="assets/foto_10.webp" alt="Ayúdanos a cumplir nuestro sueño de la luna de miel" loading="lazy" decoding="async">
+            <span class="wish-symbol" aria-hidden="true">♥</span>
+          </div>
+          <div class="wish-body">
+            <h3>Ayúdanos a cumplir nuestro sueño de la luna de miel</h3>
+            <div class="wish-price">Aporte libre</div>
+            <button class="btn alt" type="button" onclick="openGiftModal(12)">Regalar esta experiencia</button>
+          </div>
+        </article>
+</div></div></section>
 <section class="rsvp reveal" id="confirmar"><div class="wrap"><div class="kicker">Última parada antes de celebrar</div><h2 class="title">Confirma tu asistencia</h2><div class="rsvp-card"><div class="rsvp-heart" aria-hidden="true">♡</div><p class="rsvp-emotional">Lo más importante para nosotros será compartir este día contigo. Gracias por acompañarnos a escribir un nuevo capítulo de nuestra historia.</p><p class="rsvp-instructions">Completa nuestro formulario para confirmar tu asistencia, indicar tu preferencia alimentaria y dejarnos un mensaje.</p><a class="btn alt rsvp-button" href="https://forms.gle/4fGeeeYmb8B5Dqit5" target="_blank" rel="noopener">Confirmar asistencia</a><span class="rsvp-deadline">Agradecemos responder antes del <strong>30 de octubre de 2026</strong>.</span></div></div></section>
 <section class="premium-farewell reveal" id="despedida">
   <div class="farewell-overlay"></div>
@@ -426,7 +586,7 @@ const experiences=[
 {n:'Un día en las Termas Geométricas',v:'$96.000',img:'assets/foto_03.webp'},
 {n:'Ayúdanos a cumplir nuestro sueño de la luna de miel',v:'Aporte libre',img:'assets/foto_10.webp',free:true}
 ];
-const grid=document.getElementById('wishGrid');grid.innerHTML=experiences.map((x,i)=>`<article class="wish-card ${x.free?'free-card':''}"><div class="wish-image"><img src="${x.img}" alt="${x.n}" loading="lazy" decoding="async"><span class="wish-symbol">${x.free?'♥':'◇'}</span></div><div class="wish-body"><h3>${x.n}</h3><div class="wish-price">${x.v}</div><button class="btn ${x.free?'alt':''}" onclick="openGiftModal(${i})">Regalar esta experiencia</button></div></article>`).join('');
+
 const song=document.getElementById('song'),musicBtn=document.getElementById('musicBtn'),modal=document.getElementById('giftModal');
 function openInvitation(){document.getElementById('historia').scrollIntoView({behavior:'smooth'})}
 function enterInvitation(){

@@ -1,0 +1,21 @@
+{
+  "name": "Matrimonio Pamela y José",
+  "short_name": "Pamela & José",
+  "description": "Invitación al matrimonio de Pamela y José — 05 de diciembre de 2026.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#28465a",
+  "icons": [
+    {
+      "src": "assets/icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

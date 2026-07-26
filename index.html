@@ -8,13 +8,13 @@
 <meta name="author" content="Pamela y José">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
-<meta property="og:title" content="Pamela & José | Nos casamos">
+<meta property="og:title" content="Pamela & José | Nuestra invitación">
 <meta property="og:description" content="Sé parte de nuestra historia el 05 de diciembre de 2026 en San José de Maipo.">
 <meta property="og:image" content="assets/vista_previa_whatsapp.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pamela & José | Nos casamos">
+<meta name="twitter:title" content="Pamela & José | Nuestra invitación">
 <meta name="twitter:description" content="05 de diciembre de 2026 · San José de Maipo">
 <meta name="twitter:image" content="assets/vista_previa_whatsapp.jpg">
 <link rel="icon" href="assets/favicon.png" type="image/png">
@@ -118,7 +118,7 @@ section{padding-top:78px;padding-bottom:78px}.story-text p:last-child{margin-bot
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .85s ease,transform .85s ease}
 .reveal.is-visible{opacity:1;transform:none}
 .reveal-item{opacity:0;transform:translateY(18px) scale(.985);transition:opacity .65s ease,transform .65s ease}
-.reveal-item.is-visible{opacity:1;transform:var(--final-transform,none)}
+.reveal-item.is-visible{opacity:1}
 .hero-card{animation:heroIn 2.15s .35s both cubic-bezier(.2,.8,.2,1)}
 @keyframes heroIn{from{opacity:0;transform:translateY(32px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
 .music{transition:transform .25s,box-shadow .25s,background .25s}.music:hover{transform:scale(1.06)}
@@ -129,17 +129,246 @@ img{max-width:100%}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.site-loader,.reveal,.reveal-item,.hero-card,.loader-heart{animation:none!important;transition:none!important}.reveal,.reveal-item{opacity:1!important;transform:none!important}}
 @media(max-width:560px){nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding-inline:14px}nav a{white-space:nowrap}.hero-card{padding-bottom:45px}.open-btn{min-height:50px}.wish-image{height:180px}}
 
+
+/* =========================================================
+   EDICIÓN PREMIUM — MOBILE FIRST
+   ========================================================= */
+:root{
+  --sky:#668aa0;
+  --sky-dark:#29495c;
+  --mountain:#526e7d;
+  --cloud:#eef3f5;
+  --rose:#a86f68;
+  --warm:#f2e9dd;
+}
+body{background:linear-gradient(180deg,#eef3f5 0%,#f8f5ef 18%,#edf2f3 45%,#f6f0e8 73%,#e7eef1 100%)}
+body:before{display:none}
+
+/* Premium welcome */
+.premium-welcome{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;overflow:hidden;background:#1e3a4a;color:#fff;transition:opacity 1.4s ease,visibility 1.4s ease}
+.premium-welcome.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+.welcome-sky{position:absolute;inset:-5%;background:
+linear-gradient(180deg,rgba(15,39,54,.25),rgba(18,42,55,.72)),
+url('assets/foto_08.webp') center/cover no-repeat;filter:blur(3px);transform:scale(1.06);animation:welcomeZoom 12s ease-out both}
+.welcome-sky:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 32%,rgba(255,255,255,.18),transparent 40%),linear-gradient(to top,rgba(15,35,46,.8),transparent 55%)}
+.welcome-content{position:relative;z-index:2;width:min(92vw,620px);padding:32px 20px;text-align:center;text-shadow:0 4px 22px rgba(0,0,0,.34)}
+.welcome-kicker{text-transform:uppercase;letter-spacing:.32em;font-size:.68rem;font-weight:700;opacity:0;animation:welcomeRise 1.7s .25s forwards}
+.welcome-names{font-family:Georgia,serif;font-weight:400;font-size:clamp(3.2rem,16vw,6.6rem);line-height:.88;margin:24px 0 18px;display:grid;gap:7px}
+.welcome-names span,.welcome-names b{opacity:0;transform:translateY(22px)}
+.welcome-names span:first-child{animation:welcomeRise 1.8s .65s forwards}
+.welcome-names b{font-size:.38em;color:#efd8b0;font-weight:400;animation:welcomeHeart 1.8s 1.1s forwards}
+.welcome-names span:last-child{animation:welcomeRise 1.8s 1.35s forwards}
+.welcome-phrase{font-family:Georgia,serif;font-size:1.05rem;font-style:italic;opacity:0;animation:welcomeRise 1.8s 1.9s forwards;margin-bottom:34px}
+
+.welcome-button{opacity:0;animation:welcomeRise 1.2s 3.25s forwards;border:1px solid rgba(255,255,255,.72);background:rgba(255,255,255,.94);color:#29495c;border-radius:999px;padding:15px 24px;font-weight:800;font-size:.94rem;box-shadow:0 14px 40px rgba(0,0,0,.25);cursor:pointer}
+.welcome-content small{display:block;margin-top:13px;opacity:0;animation:fadeIn 1s 3.7s forwards;color:rgba(255,255,255,.82);letter-spacing:.05em}
+@keyframes welcomeZoom{from{transform:scale(1.12)}to{transform:scale(1.02)}}
+@keyframes welcomeRise{to{opacity:1;transform:translateY(0)}}
+@keyframes welcomeHeart{0%{opacity:0;transform:scale(.6)}60%{opacity:1;transform:scale(1.18)}100%{opacity:1;transform:scale(1)}}
+@keyframes fadeIn{to{opacity:1}}
+}
+}
+
+/* Hero narrative order */
+.hero{min-height:100svh;background-position:center 42%}
+.hero-card{width:min(92vw,740px)}
+.hero-invite{font-family:Georgia,serif;margin:10px auto 18px;font-size:clamp(1.12rem,4.6vw,1.65rem);line-height:1.3}
+.hero-invite strong{font-size:1.35em;font-weight:400}
+.hero-invite span{font-size:.82em}
+.date{font-size:1.06rem;letter-spacing:.18em;font-weight:700}
+.hero-time{margin-top:5px;font-size:1rem;text-transform:uppercase;letter-spacing:.11em}
+.hero-place{margin-top:8px;font-size:.86rem;letter-spacing:.08em}
+.open-btn{margin-top:22px}
+
+/* Compact sections and connected backgrounds */
+section{padding:64px 18px}
+section:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:46px;background:linear-gradient(to bottom,transparent,rgba(238,243,245,.35));pointer-events:none}
+.wrap{width:min(100%,1120px)}
+.title{font-size:clamp(2rem,10vw,3.75rem);margin-bottom:18px}
+.kicker{letter-spacing:.24em;font-size:.67rem}
+.story,.countdown,#detalles,.itinerary,#galeria,.gifts,.rsvp{background-attachment:scroll!important}
+.story-text{font-size:1.05rem;line-height:1.72}
+.story-text p:last-child{margin-bottom:0}
+
+/* More visual mobile sections */
+#detalles:before,#galeria:before,.gifts:before,.rsvp:before{opacity:.16}
+#detalles .wrap,#galeria .wrap,.gifts .wrap,.rsvp .wrap{position:relative;z-index:2}
+.card{padding:18px;border-radius:20px}
+.card-visual{height:125px;margin:-3px -3px 16px}
+.grid{gap:14px}
+.count-grid{margin:22px auto;gap:8px}
+.count-box{padding:15px 6px}
+.actions{gap:9px}
+
+/* Mobile album: complete images, no cropping */
+.polaroid-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px 8px!important;padding:20px 0 26px!important;align-items:start!important}
+.polaroid{margin:0!important;padding:7px 7px 18px!important;background:#fff!important;border-radius:2px!important;box-shadow:0 9px 22px rgba(25,45,57,.21)!important;overflow:visible!important}
+.polaroid img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;background:#eef1f2!important}
+.polaroid:nth-child(4n+1){transform:rotate(-2.5deg) translateY(8px)!important}
+.polaroid:nth-child(4n+2){transform:rotate(2deg) translateY(-4px)!important}
+.polaroid:nth-child(4n+3){transform:rotate(1.4deg) translateY(5px)!important}
+.polaroid:nth-child(4n+4){transform:rotate(-1.7deg) translateY(-2px)!important}
+
+/* Gifts feel like a travel journal */
+.wish-grid{gap:16px;margin-top:25px}
+.wish-card{border-radius:20px}
+.wish-image{height:auto;aspect-ratio:16/10}
+.wish-image img{object-fit:cover}
+.wish-body{padding:18px}
+.wish-body h3{font-size:1.18rem}
+
+/* Premium RSVP */
+.rsvp-card{border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(12px);box-shadow:0 20px 45px rgba(28,53,68,.19)}
+.rsvp-card .btn{min-height:52px}
+
+/* Farewell */
+.premium-farewell{min-height:88svh;display:grid;place-items:center;text-align:center;color:#fff;background:url('assets/foto_10.webp') center/cover no-repeat;padding:70px 22px;overflow:hidden}
+.farewell-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,55,69,.4),rgba(25,48,60,.82))}
+.farewell-content{position:relative;z-index:2;max-width:700px;text-shadow:0 5px 24px rgba(0,0,0,.38)}
+.farewell-content .kicker{color:#f2d7ae}
+.farewell-content h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(2.25rem,11vw,4.6rem);line-height:1.04;margin:12px 0 22px}
+.farewell-date{margin-top:26px;font-weight:800;letter-spacing:.18em}
+.farewell-names{font-family:Georgia,serif;font-size:2rem;margin-top:10px}
+.farewell-names span{color:#efd7ae}
+.farewell-plane{margin-top:24px;letter-spacing:.2em;color:#efd7ae}
+
+/* Remove old automatic loader */
+.site-loader{display:none!important}
+
+/* Tablet and desktop restore spacious editorial look */
+@media(min-width:700px){
+  section{padding:88px 24px}
+  .polaroid-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:20px 18px!important;padding:34px 8px 48px!important}
+  .polaroid{padding:10px 10px 28px!important}
+  .grid{gap:22px}
+  .card{padding:26px}
+}
+@media(max-width:430px){
+  .names{font-size:3.65rem}
+  .hero{padding:36px 15px}
+  .hero-card{padding-bottom:25px}
+  section{padding:54px 15px}
+  .title{font-size:2.25rem}
+  .story-text{font-size:1rem}
+  .polaroid-grid{gap:9px 6px!important}
+  .polaroid{padding:5px 5px 14px!important}
+  .wish-image{aspect-ratio:16/11}
+  .count-num{font-size:2rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .welcome-sky,.welcome-kicker,.welcome-names span,.welcome-names b,.welcome-phrase,.welcome-button,.welcome-content small{animation:none!important;opacity:1!important;transform:none!important}
+}
+
+
+.photo-lightbox{position:fixed;inset:0;z-index:10020;background:rgba(15,28,36,.94);display:none;align-items:center;justify-content:center;padding:54px 16px 20px}
+.photo-lightbox.show{display:flex}
+.photo-lightbox img{max-width:96vw;max-height:88svh;width:auto;height:auto;object-fit:contain;box-shadow:0 18px 55px rgba(0,0,0,.45)}
+.lightbox-close{position:absolute;right:16px;top:14px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);color:#fff;font-size:2rem;cursor:pointer}
+.polaroid{cursor:zoom-in}
+
+
+/* =========================================================
+   PREMIUM V9 — AJUSTE FINAL MOBILE FIRST
+   ========================================================= */
+.mobile-chapter-marker{display:none}
+.rsvp-heart{font-family:Georgia,serif;font-size:3rem;line-height:1;color:#b78274;margin-bottom:8px}
+.rsvp-emotional{font-family:Georgia,serif;font-size:1.24rem!important;line-height:1.6!important;color:#29495c;font-style:italic;max-width:610px!important}
+.rsvp-instructions{font-size:.96rem;color:#5e7079}
+.rsvp-button{margin-top:5px;box-shadow:0 12px 28px rgba(41,73,92,.24)}
+section[id]{scroll-margin-top:72px}
+
+/* Create continuous visual flow instead of empty pale bands */
+#historia,#detalles,#itinerario,#galeria,#regalos,#confirmar{
+  isolation:isolate;
+}
+#historia:after,#detalles:after,#itinerario:after,#galeria:after,#regalos:after,#confirmar:after{
+  height:68px!important;
+  background:linear-gradient(to bottom,transparent,rgba(77,108,125,.11))!important;
+}
+.story .wrap,.countdown .wrap,#detalles .wrap,.itinerary .wrap,#galeria .wrap,.gifts .wrap,.rsvp .wrap{
+  padding-top:2px;
+  padding-bottom:2px;
+}
+
+/* Gallery: preserve every image ratio and still feel intentional */
+.polaroid-grid{grid-auto-flow:row dense!important}
+.polaroid{align-self:start!important}
+.polaroid img{
+  aspect-ratio:auto!important;
+  height:auto!important;
+  width:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+.polaroid:nth-child(5n+1){--polaroid-tilt:-2.4deg}
+.polaroid:nth-child(5n+2){--polaroid-tilt:1.8deg}
+.polaroid:nth-child(5n+3){--polaroid-tilt:-.8deg}
+.polaroid:nth-child(5n+4){--polaroid-tilt:2.6deg}
+.polaroid:nth-child(5n+5){--polaroid-tilt:-1.6deg}
+
+/* Improve cards on small screens */
+@media(max-width:699px){
+  body{background:linear-gradient(180deg,#dce8ee 0%,#f4efe7 13%,#e6eef1 29%,#f1e9df 47%,#dfe9ed 66%,#f4ede4 84%,#dae6eb 100%)}
+  nav{background:rgba(36,65,81,.94);border-bottom-color:rgba(255,255,255,.14)}
+  nav a{color:#fff}
+  .mobile-chapter-marker{display:flex;align-items:center;justify-content:center;gap:11px;background:linear-gradient(90deg,#29495c,#668aa0);color:#fff;padding:12px 16px;text-transform:uppercase;letter-spacing:.16em;font-size:.64rem;font-weight:800}
+  .mobile-chapter-marker b{font-size:1rem;color:#f0d9b2}
+  section{padding-top:48px!important;padding-bottom:48px!important}
+  section:first-of-type{padding-top:52px!important}
+  .wrap{padding-left:1px;padding-right:1px}
+  .kicker{margin-bottom:8px}
+  .title{margin-top:0;margin-bottom:14px;line-height:1.05}
+  .story-text p{margin:0 0 14px}
+  .story-text p:last-child{margin-bottom:0}
+  .grid{grid-template-columns:1fr!important}
+  .card{min-height:auto!important}
+  .countdown{min-height:auto!important}
+  .count-grid{grid-template-columns:repeat(2,1fr)!important;max-width:430px}
+  .count-box{min-height:86px}
+  .timeline{margin-top:20px}
+  .timeline-item{margin-bottom:4px}
+  .event-card,.event-time{padding-right:4px!important}
+  #galeria{padding-left:10px!important;padding-right:10px!important}
+  #galeria .wrap>p{padding:0 8px;margin-bottom:8px}
+  .polaroid-grid{grid-template-columns:1fr 1fr!important;gap:11px 7px!important;padding:16px 1px 22px!important}
+  .polaroid{padding:6px 6px 16px!important;transform:rotate(var(--polaroid-tilt)) translateY(var(--polaroid-y,0))!important}
+  .polaroid:nth-child(3n+1){--polaroid-y:5px}
+  .polaroid:nth-child(3n+2){--polaroid-y:-3px}
+  .polaroid:nth-child(3n+3){--polaroid-y:2px}
+  .wish-grid{grid-template-columns:1fr!important}
+  .wish-card{overflow:hidden}
+  .wish-image{aspect-ratio:auto!important;height:auto!important;min-height:0!important}
+  .wish-image img{height:auto!important;max-height:none!important;object-fit:contain!important;background:#edf1f2}
+  .rsvp-card{margin-top:18px;padding:24px 17px!important}
+  .rsvp-emotional{font-size:1.12rem!important}
+  .rsvp-button{display:flex;justify-content:center;width:100%;box-sizing:border-box}
+  .premium-farewell{min-height:78svh;padding-top:56px;padding-bottom:56px}
+  .footer{padding-top:28px;padding-bottom:28px}
+}
+@media(max-width:390px){
+  .polaroid-grid{gap:8px 5px!important}
+  .polaroid{padding:5px 5px 13px!important}
+  .title{font-size:2.08rem!important}
+  .hero-card{padding-left:17px!important;padding-right:17px!important}
+}
+
 </style>
 <link rel="preload" as="image" href="assets/foto_08.webp" fetchpriority="high">
 </head>
-<body>
+<body class="modal-open">
 <a class="skip-link" href="#historia">Saltar al contenido</a>
-<div class="site-loader" id="siteLoader" aria-hidden="true">
-  <div class="loader-heart">♡</div>
-  <div class="loader-names">Pamela & José</div><div class="loader-subtitle">Nuestra próxima aventura comienza aquí</div>
+<div class="premium-welcome" id="premiumWelcome" role="dialog" aria-modal="true" aria-labelledby="welcomeNames">
+  <div class="welcome-sky" aria-hidden="true"></div>
+  <div class="welcome-content">
+    <div class="welcome-kicker">Nuestra próxima aventura</div>
+    <h1 class="welcome-names" id="welcomeNames"><span>Pamela</span><b>♡</b><span>José</span></h1>
+    <p class="welcome-phrase">Toda gran aventura comienza con un sí.</p>
+<button class="welcome-button" type="button" onclick="enterInvitation()">Abrir nuestra invitación <span>♫</span></button>
+    <small>Activa el sonido para vivir la experiencia completa</small>
+  </div>
 </div>
 <audio id="song" loop preload="none"><source src="photograph.mp3" type="audio/mpeg"></audio>
-<header class="hero" id="inicio"><div class="hero-card"><div class="eyebrow">Nuestro próximo destino</div><h1 class="names">Pamela <span class="amp">&</span><br>José</h1><div class="date">05 · 12 · 2026 — 18:30 HRS</div><p class="hero-invite">¡Nos casamos!<br><span>Sé parte de nuestra historia el día...</span></p><button class="open-btn" onclick="openInvitation()">Abrir invitación ♫</button></div></header>
+<header class="hero" id="inicio"><div class="hero-card"><div class="eyebrow">Nuestro próximo destino</div><h1 class="names">Pamela <span class="amp">&</span><br>José</h1><p class="hero-invite"><strong>¡Nos casamos!</strong><br><span>Sé parte de nuestra historia el día...</span></p><div class="date">05 · 12 · 2026</div><div class="hero-time">18:30 horas</div><button class="open-btn" onclick="document.getElementById('historia').scrollIntoView()">Desliza para comenzar ↓</button></div></header>
 <nav><a href="#historia">Nuestra historia</a><a href="#detalles">Detalles</a><a href="#itinerario">Itinerario</a><a href="#galeria">Fotografías</a><a href="#regalos">Regalos</a><a href="#confirmar">Confirmar</a></nav>
 <section class="story reveal" id="historia"><div class="wrap"><div class="kicker">Una historia que sigue viajando</div><h2 class="title">El comienzo de nuestro mejor destino</h2><div class="story-text"><p>Cuando el destino nos cruzó como compañeros de curso en enseñanza media. Nació entre nosotros una gran amistad, sin sospechar siquiera lo que el futuro nos tenía guardado.</p><p>Nuestro amor no tiene un día exacto en el calendario, porque se fue tejiendo despacio: entre viajes compartidos, risas espontáneas, canciones que nos definen, la vida al aire libre y una profunda complicidad.</p><p>Después vinieron los grandes proyectos, el desafío de vivir juntos y la alegría de levantar nuestro propio hogar. Hoy queremos dar el paso más especial de este viaje y formalizar nuestra historia rodeados de la gente que más queremos.</p></div></div></section>
 <section class="countdown reveal"><div class="wrap"><div class="kicker" style="color:#d7c6a1">La aventura comienza en</div><h2 class="title" style="color:white">Cuenta regresiva</h2><div class="count-grid"><div class="count-box"><div class="count-num" id="days">0</div><div class="count-label">Días</div></div><div class="count-box"><div class="count-num" id="hours">0</div><div class="count-label">Horas</div></div><div class="count-box"><div class="count-num" id="minutes">0</div><div class="count-label">Minutos</div></div><div class="count-box"><div class="count-num" id="seconds">0</div><div class="count-label">Segundos</div></div></div></div></section>
@@ -157,9 +386,25 @@ img{max-width:100%}
 <div class="timeline-item reveal-item"><div class="event-card"><h3>Término</h3><p>El cierre de una noche que quedará en nuestra historia.</p></div><div class="timeline-icon"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M52 17a24 24 0 1 0 10 42A26 26 0 0 1 52 17z"/><path d="M21 19l2 4 4 2-4 2-2 4-2-4-4-2 4-2zM59 11l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg></div><div class="event-time">03:00 hrs.</div></div>
 </div></div></section><section class="reveal" id="galeria"><div class="wrap"><div class="kicker">Postales de nuestro camino</div><h2 class="title">Nuestra galería</h2><p style="max-width:760px">Viajes, aventuras, paisajes y momentos sencillos que fueron construyendo nuestra historia. Cada fotografía guarda una parte del camino que hoy nos trae hasta aquí.</p><div class="polaroid-grid"><figure class="polaroid reveal-item"><img src="assets/foto_01.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_02.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_03.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_04.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_05.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_06.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_07.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_10.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_11.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_13.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_14.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_15.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_16.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_17.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_18.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure><figure class="polaroid reveal-item"><img src="assets/foto_19.webp" alt="Pamela y José durante uno de sus viajes" loading="lazy" decoding="async"></figure></div></div></section>
 <section class="gifts reveal" id="regalos"><div class="wrap"><div class="kicker">Experiencias para nuestro próximo viaje</div><h2 class="title">Lista de deseos para la luna de miel</h2><div class="gift-intro story-text" style="text-align:left"><p>Hemos preparado una selección de experiencias que soñamos vivir durante nuestra luna de miel. Puedes elegir una de ellas y regalar su valor sugerido mediante transferencia. Cada aporte se transformará en una nueva postal de nuestra historia como matrimonio.</p></div><div class="wish-grid" id="wishGrid"></div></div></section>
-<section class="rsvp reveal" id="confirmar"><div class="wrap"><div class="kicker">Última parada antes de celebrar</div><h2 class="title">Confirma tu asistencia</h2><div class="rsvp-card"><p>Solo falta un pequeño paso para acompañarnos en este día. Completa nuestro formulario para confirmar tu asistencia, indicar tu preferencia alimentaria y dejarnos un mensaje.</p><a class="btn alt" href="https://forms.gle/4fGeeeYmb8B5Dqit5" target="_blank" rel="noopener">Confirmar asistencia</a><span class="rsvp-deadline">Agradecemos responder antes del <strong>30 de octubre de 2026</strong>.</span></div></div></section>
-<footer class="footer"><div class="eyebrow">Nos vemos en la montaña</div><h2 class="names" style="font-size:4rem">Pamela & José</h2><p>05 de diciembre de 2026 · 18:30 hrs. · KO Eventos</p><p class="small">Una historia de viajes, naturaleza y experiencias compartidas</p></footer>
+<section class="rsvp reveal" id="confirmar"><div class="wrap"><div class="kicker">Última parada antes de celebrar</div><h2 class="title">Confirma tu asistencia</h2><div class="rsvp-card"><div class="rsvp-heart" aria-hidden="true">♡</div><p class="rsvp-emotional">Lo más importante para nosotros será compartir este día contigo. Gracias por acompañarnos a escribir un nuevo capítulo de nuestra historia.</p><p class="rsvp-instructions">Completa nuestro formulario para confirmar tu asistencia, indicar tu preferencia alimentaria y dejarnos un mensaje.</p><a class="btn alt rsvp-button" href="https://forms.gle/4fGeeeYmb8B5Dqit5" target="_blank" rel="noopener">Confirmar asistencia</a><span class="rsvp-deadline">Agradecemos responder antes del <strong>30 de octubre de 2026</strong>.</span></div></div></section>
+<section class="premium-farewell reveal" id="despedida">
+  <div class="farewell-overlay"></div>
+  <div class="farewell-content">
+    <div class="kicker">El destino nos espera</div>
+    <h2>Gracias por ser parte de nuestra historia.</h2>
+    <p>Nos vemos muy pronto para celebrar juntos esta nueva aventura.</p>
+    <div class="farewell-date">05 · 12 · 2026</div>
+    <div class="farewell-names">Pamela <span>♡</span> José</div>
+    <div class="farewell-plane" aria-hidden="true">✈ · · · · · ♡</div>
+  </div>
+</section>
+<footer class="footer"><div class="eyebrow">Nos vemos en la montaña</div><h2 class="names" style="font-size:4rem">Pamela & José</h2><p>05 de diciembre de 2026 · 18:30 hrs. · KO Eventos</p><p class="small">Viajes, naturaleza y una historia que seguimos construyendo</p></footer>
 <button class="music" id="musicBtn" onclick="toggleMusic()" aria-label="Música">♫</button>
+
+<div class="photo-lightbox" id="photoLightbox" onclick="closePhotoLightbox(event)" role="dialog" aria-modal="true" aria-label="Fotografía ampliada">
+  <button type="button" class="lightbox-close" onclick="closePhotoLightbox()">×</button>
+  <img id="lightboxImage" alt="Fotografía ampliada de Pamela y José">
+</div>
 <div class="modal" id="giftModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="backdropClose(event)"><div class="modal-card"><button class="modal-close" onclick="closeGiftModal()" aria-label="Cerrar">×</button><div class="kicker">Regalar una experiencia</div><h2 class="modal-title" id="modalTitle">Nuestra luna de miel</h2><div class="selected-gift" id="selectedGift"></div><p>Realiza la transferencia utilizando los siguientes datos. En el mensaje o comentario puedes indicar tu nombre y la experiencia elegida.</p><div class="bank" id="bank">José Alejandro Castañeda Apablaza
 RUT: 14.126.405-2
 Banco BCI
@@ -183,7 +428,18 @@ const experiences=[
 ];
 const grid=document.getElementById('wishGrid');grid.innerHTML=experiences.map((x,i)=>`<article class="wish-card ${x.free?'free-card':''}"><div class="wish-image"><img src="${x.img}" alt="${x.n}" loading="lazy" decoding="async"><span class="wish-symbol">${x.free?'♥':'◇'}</span></div><div class="wish-body"><h3>${x.n}</h3><div class="wish-price">${x.v}</div><button class="btn ${x.free?'alt':''}" onclick="openGiftModal(${i})">Regalar esta experiencia</button></div></article>`).join('');
 const song=document.getElementById('song'),musicBtn=document.getElementById('musicBtn'),modal=document.getElementById('giftModal');
-function openInvitation(){song.play().catch(()=>{});document.getElementById('historia').scrollIntoView();musicBtn.textContent='❚❚'}
+function openInvitation(){document.getElementById('historia').scrollIntoView({behavior:'smooth'})}
+function enterInvitation(){
+  const welcome=document.getElementById('premiumWelcome');
+  song.volume=0;
+  song.play().then(()=>{
+    let level=0;
+    const fade=setInterval(()=>{level=Math.min(1,level+.05);song.volume=level;if(level>=1)clearInterval(fade)},90);
+  }).catch(()=>{});
+  welcome.classList.add('is-leaving');
+  document.body.classList.remove('modal-open');
+  setTimeout(()=>welcome.remove(),1500);
+}
 function toggleMusic(){if(song.paused){song.play();musicBtn.textContent='❚❚'}else{song.pause();musicBtn.textContent='♫'}}
 function updateCountdown(){const target=new Date('2026-12-05T18:30:00-03:00').getTime();let d=Math.max(0,target-Date.now());document.getElementById('days').textContent=Math.floor(d/86400000);document.getElementById('hours').textContent=Math.floor((d%86400000)/3600000);document.getElementById('minutes').textContent=Math.floor((d%3600000)/60000);document.getElementById('seconds').textContent=Math.floor((d%60000)/1000)}setInterval(updateCountdown,1000);updateCountdown();
 function openGiftModal(i){const x=experiences[i];document.getElementById('modalTitle').textContent=x.n;document.getElementById('selectedGift').innerHTML=`<strong>${x.n}</strong><br><span style="color:var(--terracotta);font-weight:800">Valor sugerido: ${x.v}</span>`;modal.classList.add('show');document.body.classList.add('modal-open')}
@@ -192,7 +448,7 @@ function backdropClose(e){if(e.target===modal)closeGiftModal()}document.addEvent
 function copyBank(){navigator.clipboard.writeText(document.getElementById('bank').innerText).then(()=>alert('Datos bancarios copiados'))}
 function sendRSVP(e){e.preventDefault();const txt=`Hola Pamela y José, quiero confirmar mi asistencia a su matrimonio.\n\nNombre y apellido: ${document.getElementById('name').value}\nAsistencia: ${document.getElementById('attend').value}\nRestricción alimentaria: ${document.getElementById('food').value}\nMensaje: ${document.getElementById('message').value}`;window.open('https://wa.me/56950064500?text='+encodeURIComponent(txt),'_blank')}
 
-window.addEventListener('load',()=>{setTimeout(()=>document.getElementById('siteLoader')?.classList.add('hidden'),3200)});
+
 const revealObserver=new IntersectionObserver((entries)=>{
   entries.forEach((entry)=>{
     if(entry.isIntersecting){
@@ -207,6 +463,23 @@ document.querySelectorAll('.reveal,.reveal-item').forEach((el,i)=>{
 });
 song.addEventListener('play',()=>{musicBtn.textContent='❚❚';musicBtn.setAttribute('aria-label','Pausar música')});
 song.addEventListener('pause',()=>{musicBtn.textContent='♫';musicBtn.setAttribute('aria-label','Reproducir música')});
+
+
+const photoLightbox=document.getElementById('photoLightbox');
+const lightboxImage=document.getElementById('lightboxImage');
+document.querySelectorAll('.polaroid img').forEach(img=>{
+  img.addEventListener('click',()=>{
+    lightboxImage.src=img.src;
+    lightboxImage.alt=img.alt;
+    photoLightbox.classList.add('show');
+    document.body.classList.add('modal-open');
+  });
+});
+function closePhotoLightbox(e){
+  if(e && e.target!==photoLightbox && !e.target.classList.contains('lightbox-close')) return;
+  photoLightbox.classList.remove('show');
+  if(!document.getElementById('giftModal').classList.contains('show')) document.body.classList.remove('modal-open');
+}
 
 </script>
 </body></html>

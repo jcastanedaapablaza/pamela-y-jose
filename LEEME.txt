@@ -1,28 +1,18 @@
-INVITACIÓN FINAL — PAMELA & JOSÉ
-===================================
+INVITACIÓN PAMELA & JOSÉ — EDICIÓN FINAL PREMIUM V9
+===================================================
 
-Archivo principal:
-- index.html
+Diseñada con prioridad para teléfonos celulares.
 
-PUBLICACIÓN RECOMENDADA EN NETLIFY
-1. Entra a https://app.netlify.com/drop
-2. Arrastra la carpeta completa “parte_matrimonio_pamela_jose_v8”.
-3. Netlify entregará un enlace público.
-4. Desde la configuración del sitio puedes cambiar el nombre provisional.
-5. Si compras un dominio .cl, puedes conectarlo desde Domain management.
+MEJORAS DE ESTA EDICIÓN
+- Portada narrativa con orden correcto.
+- Menos espacios vacíos en celular.
+- Fondos más continuos entre secciones.
+- Galería Polaroid con fotografías completas, sin recortes.
+- Fotografías ampliables al tocarlas.
+- Tarjetas de experiencias adaptadas para mostrar mejor las imágenes.
+- Mensaje emotivo antes de confirmar asistencia.
+- Formulario publicado y funcional.
+- Archivo .nojekyll incluido para GitHub Pages.
 
-IMPORTANTE
-- El formulario de Google ya está publicado y conectado al botón “Confirmar asistencia”.
-- La música comienza después de pulsar “Abrir invitación”, porque los celulares bloquean la reproducción automática.
-- No elimines ni cambies de lugar las carpetas o archivos.
-- La vista previa para WhatsApp está en assets/vista_previa_whatsapp.jpg.
-
-DATOS DEL EVENTO
-- Sábado 05 de diciembre de 2026
-- Llegada: 18:30 horas
-- Ceremonia: 19:00 horas
-- KO Eventos, Camino al Volcán 11815, El Manzano, San José de Maipo
-- Confirmación hasta el 30 de octubre de 2026
-
-ENLACE DEL FORMULARIO PUBLICADO
-- https://forms.gle/4fGeeeYmb8B5Dqit5
+Formulario:
+https://forms.gle/4fGeeeYmb8B5Dqit5
